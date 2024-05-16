@@ -33,4 +33,5 @@ Detalhes sobre a aplicação: <br>
 - Pontos de coleta de lixo; <br>
 - Como descartar seu lixo; <br> 
 - Contatos para denuncias ambientais. <br>
+- Economia Circular <br>
 </p>
