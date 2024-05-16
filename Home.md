@@ -20,7 +20,6 @@ Benefícios da Reciclagem <br>
 Por que reciclar na praia? <br> 
 </h2>
 <p>
-
 	Mas por que devemos ter um certo apreço por reciclar na praia? Como dito antes, o Brasil está numa posição alta em poluição marítima, e isso só seria possível por conta das praias e rios que temos em nosso país. Levando isso em consideração, devemos eliminar todas as possibilidades de poluição nas praias do estado onde moramos (São Paulo). <br>
 	Contudo, este aplicativo será de grande ajuda para que todo lixo descartado de modo incorreto nas praias, possam ser evitado por reciclarem ou denunciarem alguma conduta que promova a poluição. <br>
 
