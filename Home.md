@@ -10,8 +10,9 @@ Objetivo da Aplicação <br>
 	O objetivo de nossa aplicação, é facilitar a conscientização à população a respeito de como descartar corretamente os lixos, com o intuito de evitar poluição nas praias do litoral de São Paulo.<br>
 	A reciclagem se tornou algo irrelevante aos olhos de muita gente,  tanto é que de acordo com o  BBC NEWS Brasil, nosso país ocupa a 16ª posição no ranking dos países mais poluidores dos mares. Muitos não percebem os diversos benefícios que a reciclagem trazem para nós, então é necessário conscientizá-los de como reciclar e quais os benefícios.<br>
 </p>
-
+<h2>
 Benefícios da Reciclagem <br>
+</h2>
 <p>
 	Um dos motivos que temos para reciclar, seria a economia gerada pela reutilização de materiais para a criação de novos produtos. National Geographic nos afirma o seguinte: "Um modelo de economia circular poderia reduzir os resíduos industriais em alguns setores em 80-99%, e as emissões em 79-99%.". Além do impacto comercial que a reciclagem nos proporciona, praticar tal ação irá contribuir para que tenhamos um ambiente limpo e seguro para a nós. <br>
 </p>
