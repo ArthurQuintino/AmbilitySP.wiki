@@ -6,8 +6,8 @@ Nome:  AmbilitySP
 
 
 Objetivo da Aplicação <br>
-<h2>
-	O objetivo de nossa aplicação, é facilitar a conscientização à população a respeito de como descartar corretamente os lixos, com o intuito de evitar poluição nas praias do litoral de São Paulo. <br>
+
+	## O objetivo de nossa aplicação, é facilitar a conscientização à população a respeito de como descartar corretamente os lixos, com o intuito de evitar poluição nas praias do litoral de São Paulo. <br>
 	A reciclagem se tornou algo irrelevante aos olhos de muita gente,  tanto é que de acordo com o  BBC NEWS Brasil, nosso país ocupa a 16ª posição no ranking dos países mais poluidores dos mares. Muitos não percebem os diversos benefícios que a reciclagem trazem para nós, então é necessário conscientizá-los de como reciclar e quais os benefícios. <br>
 </h2>
 
