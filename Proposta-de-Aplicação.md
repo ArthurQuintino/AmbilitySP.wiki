@@ -1,4 +1,3 @@
-<h2>Proposta de Aplicação <br>
 Componentes: Arthur dos Santos Reimberg e Arthur Quintino de Santana 2DS<br>
 Nome:  AmbilitySP
 <br>
