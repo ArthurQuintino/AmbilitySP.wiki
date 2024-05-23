@@ -1,5 +1,3 @@
-Componentes: Arthur dos Santos Reimberg e Arthur Quintino de Santana 2DS<br>
-Nome:  AmbilitySP
 <h2>
 Objetivo da Aplicação <br>
 </h2>
