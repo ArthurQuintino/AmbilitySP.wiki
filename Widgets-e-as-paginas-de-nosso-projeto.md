@@ -11,8 +11,7 @@
 
       </td>
     </tr>
-  </tbody>
-</table>
+
 ![img_1](https://github.com/ArthurQuintino/AmbilitySP/assets/149203326/b48dcbec-1f67-485e-950a-6d8ca3d673e9)
 ![img_2](https://github.com/ArthurQuintino/AmbilitySP/assets/149203326/4b006e1c-b14c-4bdf-a46a-d26cbe79f2e5)
 ![img_3](https://github.com/ArthurQuintino/AmbilitySP/assets/149203326/96bdf197-c1bc-4dab-bbd2-e6205c3592e5)
