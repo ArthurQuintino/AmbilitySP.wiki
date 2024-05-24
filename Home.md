@@ -1,5 +1,5 @@
 <h1>
-Bem vindo ao mundo AmbilitySP 
+Bem vindo(a) ao AmbilitySP 
 <h1>
 <h2>
 Objetivo da Aplicação <br>
