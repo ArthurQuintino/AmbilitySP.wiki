@@ -1,7 +1,7 @@
 <h3>1. Image </h3>
 <p>Este Widget ele é basicamente para adicionar imagens a sua aplicação. 
 
-<h3>Parâmetros principais:</h3> 
+<h3>Principais parâmetros:</h3> 
 
 AssetImage: Consegue mostrar imagens do banco de assets;
 NetworkImage: consegue pegar imagens de URLs da internet;
@@ -23,7 +23,7 @@ Border: Basicamente define bordas na imagem.
 <h3>2. Column</h3>
 <p>Será utilizado para comportar os elementos de forma vertical.
 
-<h3> Parâmetros pricipais:</h3>
+<h3> Principais parâmetros:</h3>
 
 children: outros widgets que são inseridos na column;
 mainAxisAlignment: a forma de como os elementos serão alinhados verticalmente;
@@ -34,7 +34,7 @@ mainAxisSize: serve para delimitar o tamanho da column.
 <h3>3. ElevatedButton</h3>
 <p>Este widget é simplificadamente um botão em que já vem com aparências típicas de um botão, como sombra, animação de apertar dentre outros.
 
-<h3>Parâmetros principais :</h3>
+<h3>Principais parâmetros:</h3>
 
 onPressed() Este parâmetro é para quando o botão for pressionado ele executar alguma ação, nesse caso, o botão está sendo utilizado para direcionar para outra página, logo essa funcionalidade devera ser implantada nesse parâmetro.
 Text: Define o Texto
@@ -52,7 +52,7 @@ BorderRadius: determina o raio da borda
 
 <p>O scaffold será a base para colocarmos nossos widgets. Ele será basicamente o esqueleto do aplicativo. 
 
-<h3>Parâmetros principais:</h3>
+<h3>Principais parâmetros:</h3>
 
 appBar : barra de navegação do aplicativo;
 body : o corpo do aplicativo, ou seja aquilo que irá receber todos os elementos/objetos;
