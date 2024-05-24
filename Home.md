@@ -22,14 +22,6 @@ Por que reciclar na praia? <br>
 <h2>
 Detalhes sobre a aplicação: <br>
 </h2>
-<p>
-   Alertar e disponibilizar os moradores e os turistas da região litorânea paulistana sobre questões ecológicas e ambientais, que permite que o usuário interaja com informações como: <br>
-- Dias de coleta seletiva; <br> 
-- Pontos de coleta de lixo; <br>
-- Como descartar seu lixo; <br> 
-- Contatos para denuncias ambientais. <br>
-- Economia Circular <br>
-</p>
 
 <h2>Por que do nome AmbilitySP?</h2>
 <p>O Nome AmbilitySP nasce entre a junção entre 3 principais palavras: <br>
