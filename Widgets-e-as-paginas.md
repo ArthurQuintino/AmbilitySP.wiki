@@ -48,7 +48,6 @@ Style:  para definir alguns parâmetros como cor de fundo ou cor do texto ou a e
               Primary: cor de fundo
 	onPrimary: Cor de texto
 	Elevation: Elevação do botão ao ser pressionado
-
 Shape: Para definir o arredondamento da figura <br>
 BorderRadius: determina o raio da borda <br>
 </p>
