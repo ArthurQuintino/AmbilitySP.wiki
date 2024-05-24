@@ -33,7 +33,7 @@ Detalhes sobre a aplicação: <br>
 
 <h2>Por que do nome AmbilitySP?</h2>
 <p>O Nome AmbilitySP nasce entre a junção entre 3 principais palavras: <br>
-   - "Ambiental" Devido a questões que vão ser desenvolvidas no aplicativo como sustentabilidade e ecologia.<br>
-   - "Litoral" Em função do aplicativo ser focado regionalmente no litoral.<br>
-   - "São Paulo" Por Conta de ser o estado a ser desenvolvido.<br>
+   - "Ambiental" Devido a questões que vão ser desenvolvidas no aplicativo como Sustentabilidade e Ecologia.<br>
+   - "Litoral" Em função do aplicativo ser focado regionalmente no Litoral.<br>
+   - "São Paulo" Por Conta de ser o Estado a ser desenvolvido.<br>
 <p>
