@@ -8,20 +8,20 @@
 
 <h4>Principais parâmetros:</h4> 
 
-AssetImage: Consegue mostrar imagens do banco de assets;
-NetworkImage: consegue pegar imagens de URLs da internet;
+AssetImage: Consegue mostrar imagens do banco de assets; <br>
+NetworkImage: consegue pegar imagens de URLs da internet; <br>
 
-Width: Define a largura da imagem a ser mostrada;
-Height: Define a altura da imagem a ser mostrada;
-Alignament: Ajusta o alinhamento da imagem;
+Width: Define a largura da imagem a ser mostrada; <br>
+Height: Define a altura da imagem a ser mostrada; <br>
+Alignament: Ajusta o alinhamento da imagem; <br>
 
 Fit: encarrega-se de “encaixar” a imagem dentro do espaço disponibilizado, as opções mais usadas são: 
-Cover (Cobrir) a imagem cobre todo o espaço até mesmo se precisar ser recortada;
-Fill (Preencher) Preenche todo o espaço, porém sem ser recortada, mas podendo ser distorcida; 
-contain(contém) é basicamente a imagem aumentada ao máximo, porém sem ser distorcida ou recortada.
+Cover (Cobrir) a imagem cobre todo o espaço até mesmo se precisar ser recortada; <br>
+Fill (Preencher) Preenche todo o espaço, porém sem ser recortada, mas podendo ser distorcida;  <br>
+contain(contém) é basicamente a imagem aumentada ao máximo, porém sem ser distorcida ou recortada. <br>
 
-BorderRadius:  este define a imagem com uma borda arredondada;
-Border: Basicamente define bordas na imagem.
+BorderRadius:  este define a imagem com uma borda arredondada; <br>
+Border: Basicamente define bordas na imagem. <br>
 </p>
 
 
@@ -30,9 +30,9 @@ Border: Basicamente define bordas na imagem.
 
 <h4> Principais parâmetros:</h4>
 
-children: outros widgets que são inseridos na column;
-mainAxisAlignment: a forma de como os elementos serão alinhados verticalmente;
-mainAxisSize: serve para delimitar o tamanho da column.
+children: outros widgets que são inseridos na column; <br>
+mainAxisAlignment: a forma de como os elementos serão alinhados verticalmente; <br>
+mainAxisSize: serve para delimitar o tamanho da column. <br>
 </p>
 
 
@@ -43,14 +43,14 @@ mainAxisSize: serve para delimitar o tamanho da column.
 
 onPressed() Este parâmetro é para quando o botão for pressionado ele executar alguma ação, nesse caso, o botão está sendo utilizado para direcionar para outra página, logo essa funcionalidade devera ser implantada nesse parâmetro.
 Text: Define o Texto
-
+<br>
 Style:  para definir alguns parâmetros como cor de fundo ou cor do texto ou a elevação do botão
               Primary: cor de fundo
 	onPrimary: Cor de texto
 	Elevation: Elevação do botão ao ser pressionado
 
-Shape: Para definir o arredondamento da figura
-BorderRadius: determina o raio da borda
+Shape: Para definir o arredondamento da figura <br>
+BorderRadius: determina o raio da borda <br>
 </p>
 
 <h3>4. Scaffold</h3>
@@ -59,9 +59,9 @@ BorderRadius: determina o raio da borda
 
 <h4>Principais parâmetros:</h4>
 
-appBar : barra de navegação do aplicativo;
-body : o corpo do aplicativo, ou seja aquilo que irá receber todos os elementos/objetos;
-drawer : uma sideBar que irá conter nossos redirecionamentos.
+appBar : barra de navegação do aplicativo; <br>
+body : o corpo do aplicativo, ou seja aquilo que irá receber todos os elementos/objetos; <br>
+drawer : uma sideBar que irá conter nossos redirecionamentos. <br>
 </p>
 
 
@@ -70,11 +70,11 @@ drawer : uma sideBar que irá conter nossos redirecionamentos.
 
 <h4>Principais parâmetros:</h4>
 
-Title: Text  Para definir o título que ficara na nossa appBar;
-centerTitle: Para definir o título no centro da appBar;
-backgroundColor: Define a cor de fundo da appBar;
-Drawer: Serve para colocar a barra lateral com as nossas páginas na appBar;
-textTheme: Define as propriedades e aparências do título ou texto da appbar.
+Title: Text  Para definir o título que ficara na nossa appBar; <br>
+centerTitle: Para definir o título no centro da appBar; <br>
+backgroundColor: Define a cor de fundo da appBar; <br>
+Drawer: Serve para colocar a barra lateral com as nossas páginas na appBar; <br>
+textTheme: Define as propriedades e aparências do título ou texto da appbar. <br>
 </p>
 
 <h3>6. Text</h3>
@@ -84,10 +84,10 @@ textTheme: Define as propriedades e aparências do título ou texto da appbar.
 <h4>Principais parâmetros:</h4>
 
 Posicionamento do texto:
-  .textAling;
-  .textDirection;
-maxLines : quantidade de linhas que haverá;
-style : Define questões de aparência(Tamanho da fonte e cor).
+  .textAling; <br>
+  .textDirection; <br>
+maxLines : quantidade de linhas que haverá; <br>
+style : Define questões de aparência(Tamanho da fonte e cor). <br>
 </p>
 
 
@@ -97,9 +97,9 @@ style : Define questões de aparência(Tamanho da fonte e cor).
 
 <h4>Principais parâmetros:</h4>
 
-children: widgets que seram inseridos nesta linha horizontal;
-mainAxisAlignment: a forma de como os elementos serão alinhados horizontalmente;
-mainAxisSize: serve para delimitar o tamanho do row.
+children: widgets que seram inseridos nesta linha horizontal; <br>
+mainAxisAlignment: a forma de como os elementos serão alinhados horizontalmente; <br>
+mainAxisSize: serve para delimitar o tamanho do row. <br>
 </p>
 
 
@@ -109,15 +109,15 @@ mainAxisSize: serve para delimitar o tamanho do row.
 
 <h4>Principais parâmetros:</h4>
 
-Width: Define a largura da imagem a ser mostrada;
-Height: Define a altura da imagem a ser mostrada;
-Color: Ajusta a cor do container;
-Margin: Ajusta A margem do container; 
-BorderRadius:  este define o conteiner com uma borda arredondada; 
-Border: Basicamente define bordas no container;
-transform: para manipular o container seja por espaço, dimensionando ou rotacionando;
-padding: cria um “espaço” em volta do elemento dentro das bordas delimitadas;
-Alignment: ajusta o alinhamento do conteudo do container;
+Width: Define a largura da imagem a ser mostrada; <br>
+Height: Define a altura da imagem a ser mostrada; <br>
+Color: Ajusta a cor do container; <br>
+Margin: Ajusta A margem do container;  <br>
+BorderRadius:  este define o conteiner com uma borda arredondada;  <br>
+Border: Basicamente define bordas no container; <br>
+transform: para manipular o container seja por espaço, dimensionando ou rotacionando; <br>
+padding: cria um “espaço” em volta do elemento dentro das bordas delimitadas;<br>
+Alignment: ajusta o alinhamento do conteudo do container;<br>
 </p>
 
 
@@ -127,10 +127,10 @@ Drawer é um widget que resumidamente é uma barra lateral que permite adicionar
 
 <h4>Principais Parâmetros:</h4>
 
-ListTile: é basicamente as opções de navegação presentes na drawer;
-backgroundColor: Para definir a cor de fundo da Drawer;
-Text: Para definir o título presente na Drawer;
-Column para deixar a ListTile organizada em uma coluna vertical.
+ListTile: é basicamente as opções de navegação presentes na drawer;<br>
+backgroundColor: Para definir a cor de fundo da Drawer;<br>
+Text: Para definir o título presente na Drawer;<br>
+Column para deixar a ListTile organizada em uma coluna vertical.<br>
 </p>
 
 
@@ -140,9 +140,9 @@ Column para deixar a ListTile organizada em uma coluna vertical.
 
 <h4>Principais Parâmetros:</h4>
 
-leading: permite que um widget seja posicionado antes do text, ou seja nossos ícones;
-title: é o título principal de nossa "lista" de itens;
-onTap: quando o listTile for tocado, o CallBack será chamado.
+leading: permite que um widget seja posicionado antes do text, ou seja nossos ícones;<br>
+title: é o título principal de nossa "lista" de itens;<br>
+onTap: quando o listTile for tocado, o CallBack será chamado.<br>
 </p>
 
 
@@ -152,9 +152,9 @@ onTap: quando o listTile for tocado, o CallBack será chamado.
 
 <h4>Principais Parâmetros:</h4>
 
-icon: responsável por exibir nosso ícone;
-size: define o tamanho do ícone;
-color: define a cor do nosso ícone.
+icon: responsável por exibir nosso ícone;<br>
+size: define o tamanho do ícone;<br>
+color: define a cor do nosso ícone.<br>
 </p>
 
 
@@ -164,9 +164,9 @@ color: define a cor do nosso ícone.
 
 <h4>Principais Parâmetros:</h2>
 
-options: configurações do mapa que só é possível ser utilizado através do MapOptions.
+options: configurações do mapa que só é possível ser utilizado através do MapOptions.<br>
 MapOptions: possui diversos parâmetros para se utilizar, iremos usar o Center e as variações do zoom.
-	.zoom: Nível de zoom inicial do zoom;
-	.minZoom: Nível mínimo do zoom;
-	.MaxZoom: Nível máximo do zoom.
+	.zoom: Nível de zoom inicial do zoom;<br>
+	.minZoom: Nível mínimo do zoom;<br>
+	.MaxZoom: Nível máximo do zoom.<br>
 </p>
