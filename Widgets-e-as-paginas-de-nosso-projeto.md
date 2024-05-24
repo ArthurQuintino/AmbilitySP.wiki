@@ -18,7 +18,7 @@ contain(contém) é basicamente a imagem aumentada ao máximo, porém sem ser di
 BorderRadius:  este define a imagem com uma borda arredondada;
 Border: Basicamente define bordas na imagem.
 </p>
--------------------
+
 
 <h3>2. Column</h3>
 <p>Será utilizado para comportar os elementos de forma vertical.
@@ -29,7 +29,7 @@ children: outros widgets que são inseridos na column;
 mainAxisAlignment: a forma de como os elementos serão alinhados verticalmente;
 mainAxisSize: serve para delimitar o tamanho da column.
 </p>
---------------------
+
 
 <h3>3. ElevatedButton</h3>
 <p>Este widget é simplificadamente um botão em que já vem com aparências típicas de um botão, como sombra, animação de apertar dentre outros.
@@ -47,7 +47,7 @@ Style:  para definir alguns parâmetros como cor de fundo ou cor do texto ou a e
 Shape: Para definir o arredondamento da figura
 BorderRadius: determina o raio da borda
 </p>
-----------------------
+
 <h3>4. Scaffold</h3>
 
 <p>O scaffold será a base para colocarmos nossos widgets. Ele será basicamente o esqueleto do aplicativo. 
@@ -58,7 +58,7 @@ appBar : barra de navegação do aplicativo;
 body : o corpo do aplicativo, ou seja aquilo que irá receber todos os elementos/objetos;
 drawer : uma sideBar que irá conter nossos redirecionamentos.
 </p>
---------------------
+
 
 <h3>5. AppBar</h3>
 <p>Este widget por sua vez é basicamente a parte de navegação do nosso site.
@@ -71,7 +71,7 @@ backgroundColor: Define a cor de fundo da appBar;
 Drawer: Serve para colocar a barra lateral com as nossas páginas na appBar;
 textTheme: Define as propriedades e aparências do título ou texto da appbar.
 </p>
----------------------
+
 <h3>6. Text</h3>
 
 <p>O widget Text estará presente em toda nossa aplicação, até porquê ele será utilizado para nos ajudar a transmitir textos informativos.
@@ -84,7 +84,6 @@ Posicionamento do texto:
 maxLines : quantidade de linhas que haverá;
 style : Define questões de aparência(Tamanho da fonte e cor).
 </p>
------------------------
 
 
 <h3>7. Row</h3>
@@ -97,7 +96,8 @@ children: widgets que seram inseridos nesta linha horizontal;
 mainAxisAlignment: a forma de como os elementos serão alinhados horizontalmente;
 mainAxisSize: serve para delimitar o tamanho do row.
 </p>
----------------------------
+
+
 <h3>8. Container</h3>
 
 <p>Basicamente é um widget que é responsável por comportar widgets filhos podendo até mesmo delimitar seu tamanho etc.
@@ -114,7 +114,7 @@ transform: para manipular o container seja por espaço, dimensionando ou rotacio
 padding: cria um “espaço” em volta do elemento dentro das bordas delimitadas;
 Alignment: ajusta o alinhamento do conteudo do container;
 </p>
-------------------------------
+
 
 <h3>9. Drawer: </h3>
 <p>
@@ -127,7 +127,8 @@ backgroundColor: Para definir a cor de fundo da Drawer;
 Text: Para definir o título presente na Drawer;
 Column para deixar a ListTile organizada em uma coluna vertical.
 </p>
------------------------------
+
+
 <h3>10. ListTile</h3>
 
 <p>será utilizado para criar os itens presentes em nossa sideBar.
@@ -138,7 +139,8 @@ leading: permite que um widget seja posicionado antes do text, ou seja nossos í
 title: é o título principal de nossa "lista" de itens;
 onTap: quando o listTile for tocado, o CallBack será chamado.
 </p>
---------------
+
+
 <h3>11. Icon</h3>
 
 <p>Tal widget irá representar o elemento dos ícones presentes em nossa aplicação.
@@ -149,7 +151,8 @@ icon: responsavél por exibir nosso ícone;
 size: define o tamanho do ícone;
 color: define a cor do nosso ícone.
 </p>
---------------------
+
+
 <h3>12. flutter_map</h3>
 
 <p>Um widget que é capaz de exibir um mapa, utilzaremos para criar o mapa que permitira ver pontos de coletas mais próximos.
@@ -162,4 +165,3 @@ MapOptions: possui diversos parâmetros para se utilizar, iremos usar o Center e
 	.minZoom: Nível mínimo do zoom;
 	.MaxZoom: Nível máximo do zoom.
 </p>
----------------------
