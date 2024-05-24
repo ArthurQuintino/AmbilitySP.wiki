@@ -1,7 +1,7 @@
 <h3>1. Image </h3>
 <p>Este Widget ele é basicamente para adicionar imagens a sua aplicação. 
 
-<h3>Principais Parâmetros:</h3> 
+<h3>Parâmetros principais:</h3> 
 
 AssetImage: Consegue mostrar imagens do banco de assets;
 NetworkImage: consegue pegar imagens de URLs da internet;
@@ -23,7 +23,7 @@ Border: Basicamente define bordas na imagem.
 <h3>2. Column</h3>
 <p>Será utilizado para comportar os elementos de forma vertical.
 
-<h3>Pricipais parâmetros:</h3>
+<h3> Parâmetros pricipais:</h3>
 
 children: outros widgets que são inseridos na column;
 mainAxisAlignment: a forma de como os elementos serão alinhados verticalmente;
@@ -34,7 +34,7 @@ mainAxisSize: serve para delimitar o tamanho da column.
 <h3>3. ElevatedButton</h3>
 <p>Este widget é simplificadamente um botão em que já vem com aparências típicas de um botão, como sombra, animação de apertar dentre outros.
 
-<h3>Principais parâmetros:</h3>
+<h3>Parâmetros principais :</h3>
 
 onPressed() Este parâmetro é para quando o botão for pressionado ele executar alguma ação, nesse caso, o botão está sendo utilizado para direcionar para outra página, logo essa funcionalidade devera ser implantada nesse parâmetro.
 Text: Define o Texto
@@ -52,7 +52,7 @@ BorderRadius: determina o raio da borda
 
 <p>O scaffold será a base para colocarmos nossos widgets. Ele será basicamente o esqueleto do aplicativo. 
 
-<h3>Principais parâmetros:</h3>
+<h3>Parâmetros principais:</h3>
 
 appBar : barra de navegação do aplicativo;
 body : o corpo do aplicativo, ou seja aquilo que irá receber todos os elementos/objetos;
@@ -120,7 +120,7 @@ Alignment: ajusta o alinhamento do conteudo do container;
 <p>
 Drawer é um widget que resumidamente é uma barra lateral que permite adicionar botões para outras paginas dentre outras coisas.
 
-<h3>Parametros principais:</h3>
+<h3>Principais Parâmetros:</h3>
 
 ListTile: é basicamente as opções de navegação presentes na drawer;
 backgroundColor: Para definir a cor de fundo da Drawer;
@@ -132,7 +132,7 @@ Column para deixar a ListTile organizada em uma coluna vertical.
 
 <p>será utilizado para criar os itens presentes em nossa sideBar.
 
-<h3>Parâmetros principais:</h3>
+<h3>Principais Parâmetros:</h3>
 
 leading: permite que um widget seja posicionado antes do text, ou seja nossos ícones;
 title: é o título principal de nossa "lista" de itens;
@@ -143,7 +143,7 @@ onTap: quando o listTile for tocado, o CallBack será chamado.
 
 <p>Tal widget irá representar o elemento dos ícones presentes em nossa aplicação.
 
-<h3>Parâmetros principais:</h3>
+<h3>Principais Parâmetros:</h3>
 
 icon: responsavél por exibir nosso ícone;
 size: define o tamanho do ícone;
@@ -154,7 +154,7 @@ color: define a cor do nosso ícone.
 
 <p>Um widget que é capaz de exibir um mapa, utilzaremos para criar o mapa que permitira ver pontos de coletas mais próximos.
 
-<h3>Princpais Parâmetros:</h3>
+<h3>Principais Parâmetros:</h3>
 
 options: configurações do mapa que só é possível ser utilizado através do MapOptions.
 MapOptions: possui diversos parâmetros para se utilizar, iremos usar o Center e as variações do zoom.
