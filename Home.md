@@ -19,9 +19,6 @@ Por que reciclar na praia? <br>
 	Contudo, este aplicativo será de grande ajuda para que todo lixo descartado de modo incorreto nas praias, possam ser evitado por reciclarem ou denunciarem alguma conduta que promova a poluição. <br>
 
 </p>
-<h2>
-Detalhes sobre a aplicação: <br>
-</h2>
 
 <h2>Por que do nome AmbilitySP?</h2>
 <p>O Nome AmbilitySP nasce entre a junção entre 3 principais palavras: <br>
