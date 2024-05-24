@@ -9,7 +9,6 @@
 <h4>Principais parâmetros:</h4> 
 
 AssetImage: Consegue mostrar imagens do banco de assets; <br>
-NetworkImage: consegue pegar imagens de URLs da internet; <br>
 
 Width: Define a largura da imagem a ser mostrada; <br>
 Height: Define a altura da imagem a ser mostrada; <br>
