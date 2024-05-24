@@ -1,4 +1,4 @@
-<h3>**1. Image** </h3>
+**<h3>1. Image </h3>**
 <p>Este Widget ele é basicamente para adicionar imagens a sua aplicação. 
 
 <h3>**Principais Parâmetros:** </h3>
