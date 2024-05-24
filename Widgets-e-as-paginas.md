@@ -14,7 +14,7 @@ Width: Define a largura da imagem a ser mostrada; <br>
 Height: Define a altura da imagem a ser mostrada; <br>
 Alignament: Ajusta o alinhamento da imagem; <br>
 
-Fit: encarrega-se de “encaixar” a imagem dentro do espaço disponibilizado, as opções mais usadas são: 
+Fit: encarrega-se de “encaixar” a imagem dentro do espaço disponibilizado, as opções mais usadas são: <br>
 Cover (Cobrir) a imagem cobre todo o espaço até mesmo se precisar ser recortada; <br>
 Fill (Preencher) Preenche todo o espaço, porém sem ser recortada, mas podendo ser distorcida;  <br>
 contain(contém) é basicamente a imagem aumentada ao máximo, porém sem ser distorcida ou recortada. <br>
