@@ -111,7 +111,7 @@ style : Define questões de aparência(Tamanho da fonte e cor). <br>
 
 <h4>Principais parâmetros:</h4>
 
-children: widgets que seram inseridos nesta linha horizontal; <br>
+children: widgets que serão inseridos nesta linha horizontal; <br>
 mainAxisAlignment: a forma de como os elementos serão alinhados horizontalmente; <br>
 mainAxisSize: serve para delimitar o tamanho do row. <br>
 </p>
@@ -123,6 +123,7 @@ mainAxisSize: serve para delimitar o tamanho do row. <br>
 
 <h4>Principais parâmetros:</h4>
 
+children: widgets que serão inseridos no container; <br>
 Width: Define a largura da imagem a ser mostrada; <br>
 Height: Define a altura da imagem a ser mostrada; <br>
 Color: Ajusta a cor do container; <br>
