@@ -180,7 +180,7 @@ color: define a cor do nosso ícone.<br>
 <h4>Principais Parâmetros:</h2>
 
 options: configurações do mapa que só é possível ser utilizado através do MapOptions.<br>
-MapOptions: possui diversos parâmetros para se utilizar, iremos usar o Center e as variações do zoom.
+MapOptions: possui diversos parâmetros para se utilizar, iremos usar o Center e as variações do zoom.<br>
 	.zoom: Nível de zoom inicial do zoom;<br>
 	.minZoom: Nível mínimo do zoom;<br>
 	.MaxZoom: Nível máximo do zoom.<br>
