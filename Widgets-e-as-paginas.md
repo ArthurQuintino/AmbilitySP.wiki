@@ -1,7 +1,23 @@
+<h2>Análise do Protótipo<h2>
+<p>Iniciando temos nossa tela inicial e principal. A tela inicial consiste em destacar o foco do aplicativo, que são as Praias de SP. Já a tela principal nos trás algumas informações a respeito da poluição presente no litoral e começa a conscientizar o usuário a respeito da reciclagem.</p>
 
-![png1](https://github.com/ArthurQuintino/AmbilitySP/assets/142698613/7d48f4fd-7f82-4961-bed6-307f950b7524)
+![png1](https://github.com/ArthurQuintino/AmbilitySP/assets/142698613/7d48f4fd-7f82-4961-bed6-307f950b7524) 
+
+***
+
+<p> Adentrando um pouco mais na aplicação, temos a terceira e quarta tela. A terceira tela é uma representação do menu lateral que facilitará para o usuário a navegação do aplicativo. Na quarta tela temos algumas informações de grande importância, os dias de coleta seletiva e um guia sobre como reciclar corretamente o seu próprio lixo.</p>
+
 ![png2](https://github.com/ArthurQuintino/AmbilitySP/assets/142698613/461b9ca2-5b28-46cb-936c-b96a66e4f0cd)
+
+***
+
+<p> Por fim temos as ideias finais da nossa aplicação. A quinta tela servirá de incentivo para que os usuários busquem praticar a reciclagem, pois há uma breve explicação sobre a economia circular que trás fortes motivos para por em ação tudo o que foi visto durante a aplicação. Sexta e última tela, ajuda na busca de pontos de coleta de lixo mais próximos e quais lixos tais lugares aceitam como descarte.
+
 ![png3](https://github.com/ArthurQuintino/AmbilitySP/assets/142698613/24c33dbe-2e68-476f-9f36-be11d08d80e3)
+
+
+***
+
 
 <h3>1. Image </h3>
 <p>Este Widget ele é basicamente para adicionar imagens a sua aplicação. 
