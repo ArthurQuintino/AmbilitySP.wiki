@@ -57,12 +57,10 @@ mainAxisSize: serve para delimitar o tamanho da column. <br>
 <h4>Principais parâmetros:</h4>
 
 onPressed() Este parâmetro é para quando o botão for pressionado ele executar alguma ação, nesse caso, o botão está sendo utilizado para direcionar para outra página, logo essa funcionalidade devera ser implantada nesse parâmetro.
-Text: Define o Texto
-<br>
-Style:  para definir alguns parâmetros como cor de fundo ou cor do texto ou a elevação do botão
-              Primary: cor de fundo
-	onPrimary: Cor de texto
-	Elevation: Elevação do botão ao ser pressionado
+Text: Define o Texto<br>
+Style:  para definir alguns parâmetros como cor de fundo ou elevação do botão<br>
+        backgroundColor: cor de fundo<br>
+	Elevation: Elevação do botão ao ser pressionado<br>
 Shape: Para definir o arredondamento da figura <br>
 BorderRadius: determina o raio da borda <br>
 </p>
