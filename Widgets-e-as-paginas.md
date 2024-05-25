@@ -78,7 +78,7 @@ drawer : uma sideBar que irá conter nossos redirecionamentos. <br>
 
 
 <h3>5. AppBar</h3>
-<p>Este widget por sua vez é basicamente a parte de navegação do nosso site.
+<p>Este widget por sua vez é basicamente a barra de navegação do aplicativo.
 
 <h4>Principais parâmetros:</h4>
 
