@@ -125,18 +125,18 @@ children: widgets que serão inseridos no container; <br>
 Width: Define a largura da imagem a ser mostrada; <br>
 Height: Define a altura da imagem a ser mostrada; <br>
 Color: Ajusta a cor do container; <br>
-Margin: Ajusta A margem do container;  <br>
-BorderRadius:  este define o conteiner com uma borda arredondada;  <br>
-Border: Basicamente define bordas no container; <br>
-transform: para manipular o container seja por espaço, dimensionando ou rotacionando; <br>
+Margin: Ajusta a margem do container;  <br>
+BorderRadius:  este define o container com uma borda arredondada;  <br>
+Border: Basicamente define as bordas do container; <br>
+transform: Serve para manipular a posição do container, dimensionando ou rotacionando; <br>
 padding: cria um “espaço” em volta do elemento dentro das bordas delimitadas;<br>
-Alignment: ajusta o alinhamento do conteudo do container;<br>
+Alignment: ajusta o alinhamento do conteúdo do container;<br>
 </p>
 
 
 <h3>9. Drawer: </h3>
 <p>
-Drawer é um widget que resumidamente é um menu lateral que permite adicionar botões redirecionando para outras paginas.
+Drawer é um menu lateral que permite adicionar botões redirecionando para outras páginas.
 
 <h4>Principais Parâmetros:</h4>
 
