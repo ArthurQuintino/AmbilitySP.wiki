@@ -20,7 +20,7 @@
 
 
 <h3>1. Image </h3>
-<p>Este Widget ele é basicamente para adicionar imagens a sua aplicação. 
+<p>Este Widget sera utilizado para adicionar imagens a aplicação. 
 
 <h4>Principais parâmetros:</h4> 
 
