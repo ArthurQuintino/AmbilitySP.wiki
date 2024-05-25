@@ -85,7 +85,7 @@ drawer : uma sideBar que irá conter nossos redirecionamentos. <br>
 Title: Text  Para definir o título que ficara na nossa appBar; <br>
 centerTitle: Para definir o título no centro da appBar; <br>
 backgroundColor: Define a cor de fundo da appBar; <br>
-Drawer: Serve para colocar a barra lateral com as nossas páginas na appBar; <br>
+Drawer: Serve para colocar a barra lateral com os redirecionamentos para outras páginas na appBar; <br>
 textTheme: Define as propriedades e aparências do título ou texto da appbar. <br>
 </p>
 
