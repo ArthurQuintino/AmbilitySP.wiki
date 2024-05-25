@@ -20,7 +20,7 @@
 
 
 <h3>1. Image </h3>
-<p>Este Widget sera utilizado para adicionar imagens a aplicação. 
+<p>Este Widget será utilizado para adicionar imagens á aplicação. 
 
 <h4>Principais parâmetros:</h4> 
 
@@ -28,7 +28,7 @@ AssetImage: Consegue mostrar imagens do banco de assets; <br>
 
 Width: Define a largura da imagem a ser mostrada; <br>
 Height: Define a altura da imagem a ser mostrada; <br>
-Alignament: Ajusta o alinhamento da imagem; <br>
+Alignment: Ajusta o alinhamento da imagem; <br>
 
 Fit: encarrega-se de “encaixar” a imagem dentro do espaço disponibilizado, as opções mais usadas são: <br>
 Cover (Cobrir) a imagem cobre todo o espaço até mesmo se precisar ser recortada; <br>
