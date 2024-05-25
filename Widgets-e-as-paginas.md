@@ -117,7 +117,7 @@ mainAxisSize: serve para delimitar o tamanho do row. <br>
 
 <h3>8. Container</h3>
 
-<p>Basicamente é um widget que é responsável por comportar widgets filhos podendo até mesmo delimitar seu tamanho etc.
+<p>Basicamente é um widget que é responsável por comportar widgets filhos.
 
 <h4>Principais parâmetros:</h4>
 
