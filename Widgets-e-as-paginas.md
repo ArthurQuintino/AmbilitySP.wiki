@@ -136,7 +136,7 @@ Alignment: ajusta o alinhamento do conteudo do container;<br>
 
 <h3>9. Drawer: </h3>
 <p>
-Drawer é um widget que resumidamente é uma barra lateral que permite adicionar botões para outras paginas dentre outras coisas.
+Drawer é um widget que resumidamente é um menu lateral que permite adicionar botões redirecionando para outras paginas.
 
 <h4>Principais Parâmetros:</h4>
 
