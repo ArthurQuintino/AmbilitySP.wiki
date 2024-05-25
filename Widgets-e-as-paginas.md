@@ -52,7 +52,7 @@ mainAxisSize: serve para delimitar o tamanho da column. <br>
 
 
 <h3>3. ElevatedButton</h3>
-<p>Este widget é simplificadamente um botão em que já vem com aparências típicas de um botão, como sombra, animação de apertar dentre outros.
+<p>Este widget permite adicionar um botão com algumas características já incluidas.
 
 <h4>Principais parâmetros:</h4>
 
