@@ -143,13 +143,13 @@ Drawer é um widget que resumidamente é um menu lateral que permite adicionar b
 ListTile: é basicamente as opções de navegação presentes na drawer;<br>
 backgroundColor: Para definir a cor de fundo da Drawer;<br>
 Text: Para definir o título presente na Drawer;<br>
-Column para deixar a ListTile organizada em uma coluna vertical.<br>
+Column: para deixar a ListTile organizada em uma coluna vertical.<br>
 </p>
 
 
 <h3>10. ListTile</h3>
 
-<p>será utilizado para criar os itens presentes em nossa sideBar.
+<p>Será utilizado para criar os itens presentes em nossa sideBar.
 
 <h4>Principais Parâmetros:</h4>
 
