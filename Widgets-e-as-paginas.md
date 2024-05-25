@@ -58,10 +58,10 @@ mainAxisSize: serve para delimitar o tamanho da column. <br>
 
 onPressed() Este parâmetro é para quando o botão for pressionado ele executar alguma ação, nesse caso, o botão está sendo utilizado para direcionar para outra página, logo essa funcionalidade devera ser implantada nesse parâmetro.<br>
 Text: Define o Texto<br>
-Style:  para definir alguns parâmetros como cor de fundo ou elevação do botão<br>
+Style: Serve para definir alguns parâmetros como cor de fundo ou elevação do botão<br>
         backgroundColor: cor de fundo<br>
 	Elevation: Elevação do botão ao ser pressionado<br>
-Shape: Para definir o arredondamento da figura <br>
+Shape: Serve para definir o arredondamento da figura <br>
 BorderRadius: determina o raio da borda <br>
 </p>
 
