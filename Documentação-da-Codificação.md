@@ -7,18 +7,20 @@
 Aqui nós temos o "inicio" de nossa aplicação. Para criar e configurar nossa AppBar, utilizamos o widget Appbar e seus "filhos". Houve a junção de widgets de texto e imagens para criar nossos itens de navegação. 
 
 ### Ex:
-![Group 1 (1)](https://github.com/ArthurQuintino/AmbilitySP/assets/149203326/3abb8f04-3621-4793-ba0e-eda95a5d2060)
+![Group 1](https://github.com/ArthurQuintino/AmbilitySP/assets/149203326/ccb74261-46b6-43b4-a092-5c2b7a3f9caa)
+
 
 ***
 
 ### Container:
  
-![image](https://github.com/ArthurQuintino/AmbilitySP/assets/149203326/0428bf80-67c1-42e6-84e6-536034bdc66e)
+![Captura de tela 2024-06-14 194439](https://github.com/ArthurQuintino/AmbilitySP/assets/149203326/807abcda-1c8b-4333-b290-904369017657)
+
 
 O container está presente em toda nossa aplicação, o motivo de sua utilização é criar um recipiente para organizar nossos widgets. Muitas vezes contendo somente um Text e sua estilização. O Text, por sua vez, nos trás a possibilidade de comunicar informações através da escrita.
 
 ### Ex:
-![Group 2](https://github.com/ArthurQuintino/AmbilitySP/assets/149203326/8e28ac45-4056-481a-a9f6-8d4c03f09d1c)
+![Group 2 (1)](https://github.com/ArthurQuintino/AmbilitySP/assets/149203326/fe0765f2-1b3d-4f57-aeba-e41d3018f9e6)
 <br>
 
 **Obs:** As imagens também estão dentro de um container.
@@ -32,7 +34,15 @@ O container está presente em toda nossa aplicação, o motivo de sua utilizaç�
 O Image.asset foi utilizado para adicionar imagens dentro da aplicação, também possui seus parâmetros para configurar o elemento.
 
 ### Ex:
-![Group 3](https://github.com/ArthurQuintino/AmbilitySP/assets/149203326/d6d09fbb-2b82-44a0-8951-69f30ab9faa0)
+![Group 2](https://github.com/ArthurQuintino/AmbilitySP/assets/149203326/b4de0a07-9afa-439c-865c-aaa2c977a66e)
 
+***
 
+### SingleChildScrollView
+![image](https://github.com/ArthurQuintino/AmbilitySP/assets/149203326/992c6f01-9fca-447b-ab1c-ef0b4b757192)
+
+Widget utilizado para criar a rolagem da página quando algum "child" for maior que a tela.
+
+### Ex:
+![2024-06-14 20-25-12](https://github.com/ArthurQuintino/AmbilitySP/assets/149203326/a30eac2a-cc4a-4bc8-b9a7-931ef593c002)
 ***
