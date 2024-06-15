@@ -2,6 +2,7 @@
 
 
 <p>Primeiramente para criar o projeto, deve-se utilzar a barra superior do Visual Studio Code e digitar a tecla ">" ou o atalho ctrl + shift + p e selecionar a opção Flutter: New Project.</p>
+
 ![image](https://github.com/ArthurQuintino/AmbilitySP/assets/142698613/7515f851-f92c-4dab-99c7-c5193e8b39bd)
 
 ***
