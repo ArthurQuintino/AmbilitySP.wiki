@@ -78,5 +78,5 @@ O corpo da aplicação possui um Column que engloba todos os elementos, com o ob
 ***
 
 ### Column: 
-![Group 7 (2)](https://github.com/ArthurQuintino/AmbilitySP/assets/149203326/59439643-11b5-4ea4-afa0-4e440d2b5bd2)
+![Group 7 (3)](https://github.com/ArthurQuintino/AmbilitySP/assets/149203326/b8d834c6-3c94-4432-bb72-4f48579a48ca)
 
