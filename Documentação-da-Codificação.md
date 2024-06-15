@@ -1,13 +1,14 @@
 # Código e Explicação
 
-### AppBar:
+### AppBar/Drawer:
 
 ![image](https://github.com/ArthurQuintino/AmbilitySP/assets/149203326/8572b18e-37a0-4bb3-bac6-55e101291ce3)
 
-Aqui nós temos o "inicio" de nossa aplicação. Para criar e configurar nossa AppBar, utilizamos o widget Appbar e seus "filhos". Houve a junção de widgets de texto e imagens para criar nossos itens de navegação. 
+Aqui nós temos o "inicio" de nossa aplicação. Para criar e configurar nossa AppBar, utilizamos o widget Appbar e seus "filhos", sendo o Drawer como o mais importante. No Drawer, houve a junção de widgets de texto, atalhos de navegação e imagens para criar nossos itens de navegação. 
 
 ### Ex:
-![Group 1](https://github.com/ArthurQuintino/AmbilitySP/assets/149203326/ccb74261-46b6-43b4-a092-5c2b7a3f9caa)
+
+![Group 1 (1)](https://github.com/ArthurQuintino/AmbilitySP/assets/149203326/801d8f75-7f42-48d1-b475-e74ab17e52b6)
 
 
 ***
@@ -46,3 +47,11 @@ Widget utilizado para criar a rolagem da página quando algum "child" for maior 
 ### Ex:
 ![2024-06-14 20-25-12](https://github.com/ArthurQuintino/AmbilitySP/assets/149203326/a30eac2a-cc4a-4bc8-b9a7-931ef593c002)
 ***
+### Column:
+![image](https://github.com/ArthurQuintino/AmbilitySP/assets/149203326/293b3211-a7e5-426b-bea1-f0155054810b)
+
+O corpo da aplicação possui um Column que engloba todos os elementos, com o objetivo de alinhar todos os itens de forma vertical.
+
+### Ex:
+
+![Group 3](https://github.com/ArthurQuintino/AmbilitySP/assets/149203326/71808c34-0e97-4bf4-bfd8-a8219fd2064e)
