@@ -29,3 +29,7 @@ Por que reciclar na praia? <br>
    - "Litoral" Em função do aplicativo ser focado regionalmente no Litoral.<br>
    - "São Paulo" Por Conta de ser o Estado delimitado.<br>
 <p>
+
+<h2>Referências bibliográficas</h2>
+<p>Silveira, Evanildo, Mais de 95% do lixo nas praias brasileiras é plástico, indica estudo, BBC, 2018, Disponivel em: https://www.bbc.com/portuguese/brasil-42779388 </p>
+<p>REDAÇÃO NATIONAL GEOGRAPHIC, Economia circular: o que é e por que ela beneficia o meio ambiente?, 2022, Disponivel em: https://www.nationalgeographicbrasil.com/meio-ambiente/2022/05/economia-circular-o-que-e-e-por-que-ela-beneficia-o-meio-ambiente</p>
