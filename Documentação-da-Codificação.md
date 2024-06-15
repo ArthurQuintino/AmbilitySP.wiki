@@ -14,7 +14,7 @@ Aqui nós temos o "inicio" de nossa aplicação. Para criar e configurar nossa A
 ***
 
 ### Container:
- 
+
 ![Captura de tela 2024-06-14 194439](https://github.com/ArthurQuintino/AmbilitySP/assets/149203326/807abcda-1c8b-4333-b290-904369017657)
 
 
@@ -55,3 +55,26 @@ O corpo da aplicação possui um Column que engloba todos os elementos, com o ob
 ### Ex:
 
 ![Group 3](https://github.com/ArthurQuintino/AmbilitySP/assets/149203326/71808c34-0e97-4bf4-bfd8-a8219fd2064e)
+
+## Exemplos da Segunda tela:
+
+### AppBar/Drawer:
+
+![Group 4](https://github.com/ArthurQuintino/AmbilitySP/assets/149203326/5fe3d9ee-8941-4990-adda-02353b422b4b)
+*** 
+### Container: 
+![Group 5](https://github.com/ArthurQuintino/AmbilitySP/assets/149203326/8681c158-d6b6-4951-a5a7-3f928a9c2a53)
+
+***
+### Image.asset: 
+![Group 5 (1)](https://github.com/ArthurQuintino/AmbilitySP/assets/149203326/d06a1aa2-4671-4dac-a63f-c5fe46ced941)
+***
+
+### SingleChildScrollView:
+
+![2024-06-14 21-36-20](https://github.com/ArthurQuintino/AmbilitySP/assets/149203326/fd53353d-4739-4843-92b1-bdc7a95e53b2)
+
+***
+
+### Column: 
+![Group 5 (3)](https://github.com/ArthurQuintino/AmbilitySP/assets/149203326/2831cd40-ea47-4dfd-a891-4faea8b46c6d)
