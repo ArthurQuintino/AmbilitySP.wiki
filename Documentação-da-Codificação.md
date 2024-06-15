@@ -19,20 +19,6 @@
 
 ***
 
-<p>Com o projeto criado é nescessario referenciar a pasta de imagens do projeto, para isso, deve-se abrir o arquivo: "PUBSPEC.YAML". </p>
-
-![image](https://github.com/ArthurQuintino/AmbilitySP/assets/142698613/b80f61c0-b658-4bcf-8f8d-511dd790dabf)
-
-***
-
-<p>Abrindo o arquivo, tem de se, apos a linha em que se localiza o "uses-material-design: true", inserir: "assets" e logo abaixo, o local da pasta das imagens. </p>
-
-![image](https://github.com/ArthurQuintino/AmbilitySP/assets/142698613/f9a1b6aa-6168-4f89-bbdc-49130541f236)
-
-<p>OBS: Atente-se a identação pois podem ocorrer erros de localização das imagens.</p>
-
-***
-
 # Código e Explicação
 
 ### AppBar/Drawer:
