@@ -80,3 +80,17 @@ O corpo da aplicação possui um Column que engloba todos os elementos, com o ob
 ### Column: 
 ![Group 7 (3)](https://github.com/ArthurQuintino/AmbilitySP/assets/149203326/b8d834c6-3c94-4432-bb72-4f48579a48ca)
 
+***
+
+### Videos de Navegação:
+
+https://github.com/ArthurQuintino/AmbilitySP/assets/142698613/4769e09c-c726-499c-b6b5-36fb55b649d8
+
+
+https://github.com/ArthurQuintino/AmbilitySP/assets/142698613/dac07e52-f2eb-49a0-b538-d889e7ed6238
+
+
+
+
+
+
