@@ -60,14 +60,14 @@ O corpo da aplicação possui um Column que engloba todos os elementos, com o ob
 
 ### AppBar/Drawer:
 
-![Group 6](https://github.com/ArthurQuintino/AmbilitySP/assets/149203326/1d0dbe27-d082-4782-a375-8091eebff9d7)
+![Group 6 (1)](https://github.com/ArthurQuintino/AmbilitySP/assets/149203326/afef0c33-5bdd-4e10-8833-523ede523517)
 *** 
 ### Container: 
-![Group 5 (2)](https://github.com/ArthurQuintino/AmbilitySP/assets/149203326/2cd68e62-50d2-465f-b02e-66a282dc05c7)
+![Group 7](https://github.com/ArthurQuintino/AmbilitySP/assets/149203326/b3235e78-9628-4182-8f3b-8e4622036679)
 
 ***
 ### Image.asset: 
-![Group 5 (1)](https://github.com/ArthurQuintino/AmbilitySP/assets/149203326/5823dcf6-76a3-4ea5-aebe-62024634c678)
+![Group 7 (1)](https://github.com/ArthurQuintino/AmbilitySP/assets/149203326/5e7e2639-5091-47a4-a5d5-edd41486bf08)
 
 ***
 
@@ -78,5 +78,5 @@ O corpo da aplicação possui um Column que engloba todos os elementos, com o ob
 ***
 
 ### Column: 
-![Group 5](https://github.com/ArthurQuintino/AmbilitySP/assets/149203326/cab51544-a7a7-407b-8a80-e94ea5ad17a5)
+![Group 7 (2)](https://github.com/ArthurQuintino/AmbilitySP/assets/149203326/59439643-11b5-4ea4-afa0-4e440d2b5bd2)
 
