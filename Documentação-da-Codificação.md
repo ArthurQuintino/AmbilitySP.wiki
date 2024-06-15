@@ -1,25 +1,35 @@
 # Criação do Projeto
 
+![image](https://github.com/ArthurQuintino/AmbilitySP/assets/142698613/7515f851-f92c-4dab-99c7-c5193e8b39bd)
 
 <p>Primeiramente para criar o projeto, deve-se utilzar a barra superior do Visual Studio Code e digitar a tecla ">" ou o atalho ctrl + shift + p e selecionar a opção Flutter: New Project.</p>
 
-![image](https://github.com/ArthurQuintino/AmbilitySP/assets/142698613/7515f851-f92c-4dab-99c7-c5193e8b39bd)
-
 ***
-
-<p>Nesta etapa deve-se selecionar a opção "Empty Application" para se obter a aplicação vazia.</p>
 
 ![image](https://github.com/ArthurQuintino/AmbilitySP/assets/142698613/4e39c7f6-bcf8-4e0c-9202-c614c941d3c6)
 
+<p>Nesta etapa deve-se selecionar a opção "Empty Application" para se obter a aplicação vazia.</p>
+
 ***
 
-<p> Agora é nescessario inserir o nome da aplicação, apenas em letras minúsculas. </p>
-
 ![image](https://github.com/ArthurQuintino/AmbilitySP/assets/142698613/0614219f-3567-4ddf-b205-ccedede7f02f)
+
+<p> Agora é nescessario inserir o nome da aplicação, apenas em letras minúsculas. </p>
 
 ***
 
 # Código e Explicação
+
+### Primeiras Linhas do Código
+
+![image](https://github.com/ArthurQuintino/AmbilitySP/assets/142698613/c2e8667f-bf2d-4ae3-b9d2-9f6439d37127)
+
+<p>Aqui estão as bibliotecas importadas que serão utilizadas no codigo.</p>
+
+![image](https://github.com/ArthurQuintino/AmbilitySP/assets/142698613/5f2f57bf-8ed0-4d96-8608-69a001333d3b)
+
+<p>Temos basicamente a inicialização da aplicação, o detalhamento que nossa aplicação utilizara apenas widgets sem controle de estado e logo apos o metodo build que retorna o MaterialApp principal widget para a construção da interface do aplicativo.</p>
+
 
 ### AppBar/Drawer:
 
