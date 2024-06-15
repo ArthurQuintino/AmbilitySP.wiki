@@ -26,7 +26,7 @@
 
 <p>Aqui estão as bibliotecas importadas que serão utilizadas no codigo.</p>
 
-![image](https://github.com/ArthurQuintino/AmbilitySP/assets/142698613/5f2f57bf-8ed0-4d96-8608-69a001333d3b)
+![image](https://github.com/ArthurQuintino/AmbilitySP/assets/142698613/d742df2c-f6d4-4370-a05b-ec2f66fb02d3)
 
 <p>Temos basicamente a inicialização da aplicação, o detalhamento que nossa aplicação utilizara apenas widgets sem controle de estado e logo apos o metodo build que retorna o MaterialApp principal widget para a construção da interface do aplicativo.</p>
 
