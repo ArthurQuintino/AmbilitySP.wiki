@@ -1,3 +1,33 @@
+# Criação do Projeto
+
+
+Primeiramente para criar o projeto, deve se utilzar a barra superior do Visual Studio Code e digitar a tecla ">" ou o atalho ctrl + shift + p e selecionar a opção Flutter: New Project.
+![image](https://github.com/ArthurQuintino/AmbilitySP/assets/142698613/7515f851-f92c-4dab-99c7-c5193e8b39bd)
+
+***
+
+Nesta etapa deve-se selecionar a opção "Empty Application" para se obter a aplicação vazia.
+![image](https://github.com/ArthurQuintino/AmbilitySP/assets/142698613/4e39c7f6-bcf8-4e0c-9202-c614c941d3c6)
+
+***
+
+Agora é nescessario inserir o nome da aplicação, apenas em letras minúsculas.
+![image](https://github.com/ArthurQuintino/AmbilitySP/assets/142698613/0614219f-3567-4ddf-b205-ccedede7f02f)
+
+***
+
+Com o projeto criado é nescessario referenciar a pasta de imagens do projeto, para isso, deve-se abrir o arquivo: "PUBSPEC.YAML".
+![image](https://github.com/ArthurQuintino/AmbilitySP/assets/142698613/b80f61c0-b658-4bcf-8f8d-511dd790dabf)
+
+***
+
+Abrindo o arquivo, tem de se, apos a linha em que se localiza o "uses-material-design: true", inserir: "assets" e logo abaixo, o local da pasta das imagens. 
+![image](https://github.com/ArthurQuintino/AmbilitySP/assets/142698613/f9a1b6aa-6168-4f89-bbdc-49130541f236)
+
+OBS: Atente-se a identação pois podem ocorrer erros de localização das imagens.
+
+***
+
 # Código e Explicação
 
 ### AppBar/Drawer:
