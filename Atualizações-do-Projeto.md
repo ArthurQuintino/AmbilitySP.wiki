@@ -16,18 +16,22 @@
 
 
 ![img1](https://github.com/user-attachments/assets/c4804635-58eb-4950-bb7f-b6c6458c3c3f)
+##Aqui temos a implementação das classes com seus atributos e seus construtores.
 -----------------------------
 ![img2](https://github.com/user-attachments/assets/e66e8c5d-36ee-48b9-ad7e-2499feae1479)
+##Aqui vemos a Classe local coleta que basicamente pega o horario local do telefone e verifica com base no horario se o serviço de coleta esta disponivel.
 -----------------------------
 ![img3](https://github.com/user-attachments/assets/b857ef33-af06-4f82-8441-9b8bf09f6db5)
------------------------------
-![img4](https://github.com/user-attachments/assets/c7be01e5-44ee-4a40-b148-23ca2059f691)
+##Nesta pagina tem a classe Contato que basicamente reune todas as informações de contatos das entidades ambientalistas e com o metodo pode redirecionar o usuario a contatar-se com eles.
 -----------------------------
 ![img5](https://github.com/user-attachments/assets/ae57ffe2-2496-4e55-ae1e-919383469a45)
+##Aqui temos basicamente 2 pre-estilizações de botões e o Metodo que retorna o resultado da multiplicação do peso fornecido pelo usuario e pela cotação do material selecionado
 -----------------------------
 ![img6](https://github.com/user-attachments/assets/94661d98-49b6-4fa3-b376-c877742c960f)
+##Por sua vez nesta temos a implementação de uma lista com os atributos da classe calculadoraGanhos que armazena todos os materiais e a cotação dos preços por Kilo que sera utilizado posteriormente em uma listview para o usuario escolher o material e assim poder retornar o resultado com base no valor de Quilos fornecido pelo usuario multiplicado pela cotação do material
 -----------------------------
 ![img7](https://github.com/user-attachments/assets/8b963991-f555-4b34-86e9-647f2d29ffa2)
+## nesta pagina temos o container principal da pagina Calculadora que tem embutido um listview com construtor que fornece os dados para a listview com base na aquela lista podendo assim o usuario visualizar todos os materiais com todas suas respectivas cotações
 
 
 
