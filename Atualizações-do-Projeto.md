@@ -34,19 +34,19 @@
 
 ![img9](https://github.com/user-attachments/assets/21bac094-508d-42c2-a6ac-c54c8b602c5b)
 
-<p>Aqui temos basicamente duas variaveis que guardam o contexto do tamanho da tela, largura e altura, uma pre-estilização de botão e um Metodo que retorna o resultado da multiplicação do peso fornecido pelo usuario e pela cotação do material selecionado</p>
+<p>Aqui temos basicamente duas variaveis que guardam o contexto do tamanho da tela, largura e altura, uma pre-estilização de botão e um Metodo que retorna o resultado da multiplicação do peso fornecido pelo usuario e pela cotação do material selecionado.</p>
 
 -----------------------------
 
 ![img6](https://github.com/user-attachments/assets/94661d98-49b6-4fa3-b376-c877742c960f)
 
-<p>Aqui temos 4 variaveis locais para o armazenamento das respostas do usuario e a implementação de uma lista com os atributos da classe calculadoraGanhos que armazena todos os materiais e a cotação dos preços por Quilo que sera utilizado posteriormente em uma listview para o usuario escolher o material e assim poder retornar o resultado com base no valor de Quilos fornecido pelo usuario multiplicado pela cotação do material</p>
+<p>Aqui temos 4 variaveis locais para o armazenamento das respostas do usuario e a implementação de uma lista com os atributos da classe calculadoraGanhos que armazena todos os materiais e a cotação dos preços por Quilo que sera utilizado posteriormente em uma listview para o usuario escolher o material e assim poder retornar o resultado com base no valor de Quilos fornecido pelo usuario multiplicado pela cotação do material.</p>
 
 -----------------------------
 
 ![img7](https://github.com/user-attachments/assets/8b963991-f555-4b34-86e9-647f2d29ffa2)
 
-<p>nesta página temos o container principal da página Calculadora que tem embutido um listview com construtor que fornece os dados para a listview com base na aquela lista podendo assim o usuario visualizar todos os materiais com todas suas respectivas cotações </p>
+<p>Nesta página temos o container principal da página Calculadora que tem embutido um listview com construtor que fornece os dados para a listview com base na aquela lista podendo assim o usuario visualizar todos os materiais com todas suas respectivas cotações.</p>
 
 
 
