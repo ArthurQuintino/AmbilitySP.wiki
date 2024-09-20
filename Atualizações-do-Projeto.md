@@ -34,7 +34,7 @@
 
 ![img9](https://github.com/user-attachments/assets/21bac094-508d-42c2-a6ac-c54c8b602c5b)
 
-<p>Aqui temos basicamente uma pre-estilização de botão e um Metodo que retorna o resultado da multiplicação do peso fornecido pelo usuario e pela cotação do material selecionado</p>
+<p>Aqui temos basicamente duas variaveis que guardam o contexto do tamanho da tela, largura e altura, uma pre-estilização de botão e um Metodo que retorna o resultado da multiplicação do peso fornecido pelo usuario e pela cotação do material selecionado</p>
 
 -----------------------------
 
