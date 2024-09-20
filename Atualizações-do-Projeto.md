@@ -32,9 +32,9 @@
 
 -----------------------------
 
-![img5](https://github.com/user-attachments/assets/ae57ffe2-2496-4e55-ae1e-919383469a45)
+![img9](https://github.com/user-attachments/assets/21bac094-508d-42c2-a6ac-c54c8b602c5b)
 
-<p>Aqui temos basicamente 2 pre-estilizações de botões e o Metodo que retorna o resultado da multiplicação do peso fornecido pelo usuario e pela cotação do material selecionado</p>
+<p>Aqui temos basicamente uma pre-estilização de botão e um Metodo que retorna o resultado da multiplicação do peso fornecido pelo usuario e pela cotação do material selecionado</p>
 
 -----------------------------
 
