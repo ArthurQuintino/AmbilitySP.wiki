@@ -40,7 +40,7 @@
 
 ![img6](https://github.com/user-attachments/assets/94661d98-49b6-4fa3-b376-c877742c960f)
 
-<p>Por sua vez nesta temos a implementação de uma lista com os atributos da classe calculadoraGanhos que armazena todos os materiais e a cotação dos preços por Kilo que sera utilizado posteriormente em uma listview para o usuario escolher o material e assim poder retornar o resultado com base no valor de Quilos fornecido pelo usuario multiplicado pela cotação do material</p>
+<p>Aqui temos 4 variaveis locais para o armazenamento das respostas do usuario e a implementação de uma lista com os atributos da classe calculadoraGanhos que armazena todos os materiais e a cotação dos preços por Kilo que sera utilizado posteriormente em uma listview para o usuario escolher o material e assim poder retornar o resultado com base no valor de Quilos fornecido pelo usuario multiplicado pela cotação do material</p>
 
 -----------------------------
 
