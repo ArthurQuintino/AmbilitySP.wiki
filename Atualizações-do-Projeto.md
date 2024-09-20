@@ -1,7 +1,7 @@
 # Principais Atualizações do Projeto
 
-## ### Paleta de cores: Alteração das cores do background, navbar, Footer e de alguns Containers, com objetivo de melhorar a Visualização do usuário
-## ### Cores Alteradas:
+##  Paleta de cores: Alteração das cores do background, navbar, Footer e de alguns Containers, com objetivo de melhorar a Visualização do usuário
+##  Cores Alteradas:
 ### NavBar (#006633 para #113C13)
 ### Background (#4DA768 para #0E1A0F)
 ### Container Primarios (#73d36b para #3E8538)
