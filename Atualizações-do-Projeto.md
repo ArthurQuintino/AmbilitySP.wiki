@@ -46,7 +46,14 @@
 
 ![img7](https://github.com/user-attachments/assets/8b963991-f555-4b34-86e9-647f2d29ffa2)
 
-<p>Nesta página temos o container principal da página Calculadora que tem embutido um listview com construtor que fornece os dados para a listview com base na aquela lista podendo assim o usuario visualizar todos os materiais com todas suas respectivas cotações.</p>
+<p>Nesta página temos o container principal da página Calculadora que tem embutido um listView com construtor que fornece os dados para a listView com base na aquela lista podendo assim o usuário visualizar todos os materiais com todas suas respectivas cotações.</p>
 
 
+
+-------------------------------
+
+# Video do aplicativo funcionando:
+
+
+https://github.com/user-attachments/assets/50efd2fd-3139-444a-bf92-4fc1662ef9d2
 
