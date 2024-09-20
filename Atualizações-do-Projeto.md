@@ -22,13 +22,13 @@
 
 ![img2](https://github.com/user-attachments/assets/e66e8c5d-36ee-48b9-ad7e-2499feae1479)
 
-<p>Aqui vemos a Classe local coleta que basicamente pega o horario local do telefone e verifica com base no horario se o serviço de coleta esta disponivel.</p>
+<p>Aqui vemos a Classe local coleta que basicamente pega o horario local do telefone e verifica com base no horario se o serviço de coleta está disponivel.</p>
 
 -----------------------------
 
 ![img3](https://github.com/user-attachments/assets/b857ef33-af06-4f82-8441-9b8bf09f6db5)
 
-<p>Nesta pagina tem a classe Contato que basicamente reune todas as informações de contatos das entidades ambientalistas e com o metodo pode redirecionar o usuario a contatar-se com eles.</p>
+<p>Nesta página tem a classe Contato que basicamente reune todas as informações de contatos das entidades ambientais com o metodo pode redirecionar o usuario a contatar-se com eles.</p>
 
 -----------------------------
 
@@ -40,13 +40,13 @@
 
 ![img6](https://github.com/user-attachments/assets/94661d98-49b6-4fa3-b376-c877742c960f)
 
-<p>Aqui temos 4 variaveis locais para o armazenamento das respostas do usuario e a implementação de uma lista com os atributos da classe calculadoraGanhos que armazena todos os materiais e a cotação dos preços por Kilo que sera utilizado posteriormente em uma listview para o usuario escolher o material e assim poder retornar o resultado com base no valor de Quilos fornecido pelo usuario multiplicado pela cotação do material</p>
+<p>Aqui temos 4 variaveis locais para o armazenamento das respostas do usuario e a implementação de uma lista com os atributos da classe calculadoraGanhos que armazena todos os materiais e a cotação dos preços por Quilo que sera utilizado posteriormente em uma listview para o usuario escolher o material e assim poder retornar o resultado com base no valor de Quilos fornecido pelo usuario multiplicado pela cotação do material</p>
 
 -----------------------------
 
 ![img7](https://github.com/user-attachments/assets/8b963991-f555-4b34-86e9-647f2d29ffa2)
 
-<p>nesta pagina temos o container principal da pagina Calculadora que tem embutido um listview com construtor que fornece os dados para a listview com base na aquela lista podendo assim o usuario visualizar todos os materiais com todas suas respectivas cotações </p>
+<p>nesta página temos o container principal da página Calculadora que tem embutido um listview com construtor que fornece os dados para a listview com base na aquela lista podendo assim o usuario visualizar todos os materiais com todas suas respectivas cotações </p>
 
 
 
